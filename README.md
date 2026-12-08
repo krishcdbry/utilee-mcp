@@ -1,5 +1,7 @@
 # Utilee MCP Server
 
+[![Utilee MCP connector](https://glama.ai/mcp/connectors/dev.utilee.mcp/utilee/badges/score.svg)](https://glama.ai/mcp/connectors/dev.utilee.mcp/utilee)
+
 Free, stateless, read-only **Model Context Protocol (MCP)** server exposing 11 deterministic creator and automation utilities from [Utilee](https://www.utilee.dev) — built for the exact jobs LLMs routinely get wrong:
 
 - **DST-aware cron schedules** (`cron_explain`)
