@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.utilee/utilee-mcp",
+  "description": "Free stateless MCP server with 11 deterministic creator & automation tools: DST-aware cron, SMPTE drop-frame timecode, SRT/VTT/SBV subtitles, safe zones, and SaaS cost calculators.",
+  "repository": {
+    "url": "https://github.com/krishcdbry/utilee-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://www.utilee.dev/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.utilee.dev/public"
+    }
+  ]
+}
